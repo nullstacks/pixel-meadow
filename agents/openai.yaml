@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pixel Meadow"
+  short_description: "Design responsive interfaces with pixel-art scenery"
+  default_prompt: "Use $pixel-meadow to design this interface with responsive components and pixel-art scenery. When I supply an existing file, redesign it and preserve its working flows."

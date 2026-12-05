@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shell bot motion sample</title>
+<link rel="stylesheet" href="shell-bots.css">
+<script src="shell-bots.js" defer></script>
+<link rel="stylesheet" href="sample-page.css">
+<script src="sample-page.js" defer></script>
+<style>
+  body { margin: 0 auto; padding: 12vh 1.25rem; max-width: 42rem; font: 1.1rem/1.5 system-ui, sans-serif; color: #182733; }
+  h1 { font-size: clamp(2.5rem, 8vw, 5rem); letter-spacing: -.055em; line-height: 1.05; }
+  h1 shell-sprite { --sprite-size: max(.85em, 44px); }
+</style>
+<main>
+  <h1>Meet the shell
+    <shell-sprite species="pulse" label="Greet the bell shell">
+      <svg viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true">
+        <g data-body>
+          <path fill="currentColor" d="M6 3h8v2h3v3h2v6h-3v3h-2v-4h-3v5H9v-5H6v4H4v-3H1V8h2V5h3z"/>
+          <g data-gaze><g data-eyes fill="white"><path d="M6 7h2v3H6z M12 7h2v3h-2z"/></g></g>
+        </g>
+      </svg>
+    </shell-sprite>
+  </h1>
+  <p>Move the pointer beside a face. Click, tap, or focus a shell and press Space to greet it.</p>
+  <!-- This disclosure works before enhancement. Its containing block spans the content column. -->
+  <div class="sample-actions">
+    <details class="release-picker">
+      <summary>Explore the example</summary>
+      <div class="release-list">
+        <a href="#device">Inspect the frame and crew</a>
+        <a href="#feature">Read the feature card</a>
+      </div>
+    </details>
+  </div>
+  <figure id="device" class="sample-stage">
+    <div class="device-stack">
+      <!-- The crew and phone share a width. The gap in the center is reserved for the earpiece. -->
+      <div class="crew" data-crew>
+    <shell-sprite species="tuck" label="Greet the spiral shell" style="--sprite-ink:#08715d">
+      <svg viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true">
+        <g data-body>
+          <path fill="currentColor" d="M7 2h6v2h3v3h2v7h-3v2H5v2H2v-6h1V7h2V4h2z"/>
+          <path fill="white" opacity=".5" d="M7 5h5v1H8v2H7z"/>
+          <g data-gaze><g data-eyes fill="white"><path d="M6 10h2v3H6z M12 10h2v3h-2z"/></g></g>
+        </g>
+      </svg>
+    </shell-sprite>
+    <shell-sprite species="tip" label="Greet the fan shell" style="--sprite-ink:#7542a4">
+      <svg viewBox="0 0 20 20" shape-rendering="crispEdges" aria-hidden="true">
+        <g data-body>
+          <path fill="currentColor" d="M2 5h3V3h3v2h4V3h3v2h3v3h1v4h-3v2h-3v3H7v-3H4v-2H1V8h1z"/>
+          <g data-gaze><g data-eyes fill="white"><path d="M6 8h2v3H6z M12 8h2v3h-2z"/></g></g>
+        </g>
+      </svg>
+    </shell-sprite>
+      </div>
+      <div class="device-frame">
+        <div class="device-screen">
+          <p>Local terminal preview</p>
+          <code>$ pwd<br>/home/shelly</code>
+        </div>
+      </div>
+    </div>
+    <figcaption>The spiral shell retracts. The fan shell tilts. Greet either one and watch its neighbor.</figcaption>
+  </figure>
+  <article class="sample-feature" id="feature">
+    <h2>Read the last command</h2>
+    <p>The terminal keeps the command and its output together. In this example, <code>pwd</code> prints the current folder.</p>
+  </article>
+</main>
+</html>

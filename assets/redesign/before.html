@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team files</title>
+  <script src="filter.js" defer></script>
+  <style>
+    header { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Team files</h1>
+      <form method="get" role="search">
+        <label for="search">Search files</label>
+        <input id="search" name="q" type="search">
+        <label for="kind">Type</label>
+        <select id="kind" name="kind">
+          <option value="">All types</option><option value="doc">Document</option><option value="sheet">Spreadsheet</option>
+        </select>
+        <button type="submit">Apply</button>
+      </form>
+    </header>
+    <p id="count">3 files</p>
+    <ul id="files">
+      <li data-kind="doc"><span>Field guide</span> <small>Document</small></li>
+      <li data-kind="sheet"><span>Travel budget</span> <small>Spreadsheet</small></li>
+      <li data-kind="doc"><span>Workshop notes</span> <small>Document</small></li>
+    </ul>
+    <p id="empty" hidden>No files match your filters.</p>
+  </main>
+</body>
+</html>
